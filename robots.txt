@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sahaknoman25.github.io/mobile-shop-website/sitemap.xml
